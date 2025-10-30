@@ -5,5 +5,5 @@ plugin "aws" {
 }
 
 config {
-  call_module_type = "local"
+  call_module_type = "local" #local repo, not remote
 }

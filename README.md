@@ -9,5 +9,9 @@ enable_ownership_controls, tags.
 Outputs: bucket_id, bucket_arn, bucket_domain_name.
 
 Before you can use contribute to module, you need to install the following tools:
+
 pre-commit (PyPI)
-pip install pre-commit, then pre-commit install
+
+pip install pre-commit,
+
+pre-commit install --hook-type pre-commit --hook-type commit-msg
