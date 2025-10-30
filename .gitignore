@@ -1,0 +1,22 @@
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+*.tfstate
+
+
+# Local variables and sensitive files
+terraform.tfvars
+*.tfvars
+*.tfvars.json
+
+
+# Lock file – commit in root modules, ignore in reusable modules
+.terraform.lock.hcl
+
+# Editor/OS files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
